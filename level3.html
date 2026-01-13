@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" href="./images/island_logo-01.png">
+  <link href="https://fonts.cdnfonts.com/css/30-pack-girl" rel="stylesheet">
+  <title>L3 IslezAdventure Quiz</title> 
+  <link rel="stylesheet" href="styleslevels.css">
+</head>
+<body  id="level">
+
+  <div id="startcontainer3">
+    <img class="logo-mini" src="./images/island_logo-01.png">
+
+    <button id="startLevel3" onclick="startLevel3()">Level 3</button>
+
+    <section id="grid-funfacts">
+       <!--------------------FUN FACT 1--------------------------->
+
+
+          <div class="hover grid-area-twelve"></div>
+          <div class="stuff grid-area-tweleve">
+    
+                
+                <h3>FUN <strong>FACT</strong></h3>
+                <br>
+                <p class="fact"><strong> In the Hawaiian islands</strong>
+                 you can find waterfalls of different sizes and heights.<br>
+                  <b>Kauai</b> has almost 10,000 of them.
+                  </p>
+                </div>
+<!--------------------FUN FACT 2--------------------------->      
+
+        <div class="hover grid-area-ten"></div>
+        <div class="stuff grid-area-ten">
+
+      
+      <h3>FUN <strong>FACT</strong></h3>
+      <br>
+      <p class="fact">Fernandina Island has the <b>only marine lizards</b> on the planet.</b> 
+          <br>
+      They are evolved iguanas that had to adapt to survive, 
+      brilliant swimmers that eat seaweed and other algae 
+      found on rocks underwater.
+        </p>
+      </div>
+
+
+
+    </section>
+
+    </div>
+
+    <section id="level3">
+    <img class="logo-mini" src="./images/island_logo-01.png">
+
+    <div id="questionbox">
+
+      <a href="level1.html"><button id="restartLevel1">Restart</button></a>
+  
+  <p id="matchinginfo">Drag the answer over to the matching qusetion</p>
+
+  <main id="container">
+    <div>
+      <ul class="draggable-list">
+        <li id="e1" draggable="true">I wave, even if you don’t say hello.</li>
+        <li id="e2" draggable="true">Born deep below I can create land and destroy as I grow.</li>
+        <li id="e3" draggable="true">What will you always find at the end of the rainbow?</li>
+        <li id="e4" draggable="true">What can run but not walk?</li>
+        <li id="e5" draggable="true">What word starts with IS, end with AND, and has LA in the middle?</li>
+      </ul>
+    </div>
+    <div>
+      <ul class="draggable-list">
+        <li id="s2" draggable="true">A volcano </li>
+        <li id="s5" draggable="true">ISLAND</li>
+        <li id="s1" draggable="true">A flag</li>
+        <li id="s3" draggable="true">w</li>
+        <li id="s4" draggable="true">river</li>
+      </ul>
+    </div>
+  </main>
+
+            <div id="points"></div>
+
+            <div id="lives"></div>
+
+            <div id="timer"></div>
+
+  <div id="endMessage">
+    <h3>Well done!</h3>
+    <table>
+      <tr>
+        <th>Question</th>
+        <th>Answer</th>
+      </tr>
+      <tr>
+        <td>I wave, even if you don’t say hello.</td>
+        <td>A flag</td>
+      </tr>
+      <tr>
+        <td>Born deep below I can create land and destroy as I grow.</td>
+        <td>A volcano </td>
+      </tr>
+      <tr>
+        <td>What will you always find at the end of the rainbow?</td>
+        <td>w</td>
+      </tr>
+      <tr>
+        <td>What can run but not walk?</td>
+        <td>river</td>
+      </tr>
+      <tr>
+        <td>What word starts with IS, end with AND, and has LA in the middle?</td>
+        <td>ISLAND</td>
+      </tr>
+    </table>
+
+  </div>
+
+  <button id = "winnerbutton">CLICK ME</button>
+
+  <div class="modal" id="modal">
+      <div class="modal-inner">
+        <h2>Congratulations you win</h2>
+
+        <img id="brain" src="./images/brain_congratulations.gif" alt="">
+
+        <div id="totals">
+
+            <div id="totalpoints"></div>
+
+            <div id="totallives"></div>
+
+          </div>
+        
+        <a href="index.html"><button id="replay">CLICK TO REPLAY THE QUIZ</button></a>
+      </div>
+  </div>
+
+</div>
+</section>
+
+<audio id="right">
+  <source src="./audio/right.mp3" type="audio/mpeg">
+</audio>
+
+<audio id="wrong">
+  <source src="./audio/wrong.mp3" type="audio/mpeg">
+</audio>
+
+<audio id="success">
+  <source src="./audio/success.mp3" type="audio/mpeg">
+</audio>
+
+<audio id="lose">
+  <source src="./audio/lose.mp3" type="audio/mpeg">
+</audio>
+
+<audio id="loselife">
+  <source src="./audio/loselife.mp3" type="audio/mpeg">
+</audio>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="scorelives.js"></script>
+  <script src="script3.js"></script>
+
+  
+</body>
+</html>

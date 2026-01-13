@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="./images/island_logo-01.png">
+    <link rel="stylesheet" href="styleslevels.css">
+    <link href="https://fonts.cdnfonts.com/css/30-pack-girl" rel="stylesheet">
+    <title>L1 IslezAdventure Quiz</title>
+</head>
+<body id="level">
+
+    <div id="startcontainer1">
+        <img class="logo-mini" src="./images/island_logo-01.png">
+
+        <button id="startLevel1">Level 1</button>
+
+        <section id="grid-funfacts">
+      <!--------------------FUN FACT 1--------------------------->
+            
+        <div class="hover"></div>
+        <div class="stuff">
+        <h3>FUN <strong>FACT</strong></h3>
+                <br>
+                <p class="fact">
+                    <b>Ocean scavengers are</b><br>
+                    small crusty crustaceans, sand hoppers and beach fleas are near on the sandy shore lines 
+                    were the  high tide marks are visible. 
+                    <br>
+                    <br>
+                    These all feed of the waste from 
+                    the waves that wash up.
+                </p>
+        </div>
+
+    <!--------------------FUN FACT 2--------------------------->
+
+            <div class="hover grid-area-one"></div>
+            <div class="stuff grid-area-one">
+            
+            <h3>FUN <strong>FACT</strong></h3>
+            <br>
+            <p class="fact"><b>Island GIGANTISM</b> is due to Island isolation from mainland 
+                and increased food supply, lack of predators and limited competition.
+                <br>
+                <br>
+                An evolutionary phenomenon where animals on islands become larger
+                than their mainland relatives. It's part of the "island effect"
+                The island rule also applies to plants too.
+            </p>
+            </div>
+
+             <!--------------------FUN FACT 3--------------------------->
+
+            <div class="hover grid-area-nine"></div>
+            <div class="stuff grid-area-nine">
+             
+            <h3>FUN <strong>FACT</strong></h3>
+            <br>
+            <p class="fact">The title of the smallest inhabited island often 
+            goes to Bishop Rock,located off the coast of Cornwall, England. 
+            It is home to a lighthouse and has no permanent residents, 
+            but it is frequently noted for its small size.</p>
+            <br>
+            </div>
+
+        </section>
+
+
+
+    </div>
+
+    <section id="level1">
+        <img class="logo-mini" src="./images/island_logo-01.png">
+
+        <div id="questionbox">
+
+            <p id="questiontext"></p>
+
+            <button id="restartLevel1">Restart</button>
+
+            <a href="level2.html"><button id="gotoLevel2">Level 2</button></a>
+
+            <div id="truefalseButtons">
+
+                <button id="trueButton">true</button>
+
+                <button id="falseButton">false</button>
+
+            </div>
+
+            <div id="result"></div>
+
+            <div id="points"></div>
+
+            <div id="lives"></div>
+
+            <div id="timer"></div>
+
+        </div>
+
+    </section>
+
+    <audio id="right">
+        <source src="./audio/right.mp3" type="audio/mpeg">
+    </audio>
+
+    <audio id="wrong">
+        <source src="./audio/wrong.mp3" type="audio/mpeg">
+    </audio>
+
+    <audio id="success">
+        <source src="./audio/success.mp3" type="audio/mpeg">
+    </audio>
+
+    <audio id="lose">
+        <source src="./audio/lose.mp3" type="audio/mpeg">
+    </audio>
+
+    <audio id="loselife">
+        <source src="./audio/loselife.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="scorelives.js"></script>
+    <script src="script1.js"></script>
+    
+</body>
+</html>

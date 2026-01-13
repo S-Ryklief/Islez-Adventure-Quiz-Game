@@ -1,0 +1,529 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#startcontainer1{
+    background-image: url('./images/land.png');
+    background-size: contain;
+
+}
+#startcontainer2{
+    background-image: url('./images/mountain_area.png');
+    background-size: cover;
+
+}
+
+#startcontainer3{
+    background-image: url('./images/waterfall.png');
+    background-size: cover;
+
+}
+
+#level {
+    position: relative;
+  }
+  
+  #startcontainer1, #startcontainer2, #startcontainer3 {
+    position: absolute; /* Position it above the question box */
+    left: 50%;
+    transform: translateX(-50%); /* Center horizontally */
+    z-index: 10; /* Ensure it appears above other elements */
+  }
+  
+
+#startcontainer1, #startcontainer2, #startcontainer3{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #a5e5c6;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+#restartLevel1{
+    display: block;
+    margin: 150px auto;
+}
+
+#gotoLevel2, #gotoLevel3{
+    width: 300px;
+    position: absolute;
+    bottom: 70px;
+    left: -20px;
+}
+
+#startLevel1, #restartLevel1, #gotoLevel2, #startLevel2, #gotoLevel3, #startLevel3{
+    /* background-color: #e0dfad; */
+    background-color: #ffcd2e;
+    font-size: 50px;
+    font-family: '30 Pack Girl', sans-serif;
+    color: #063738;
+    padding: 20px 20px 10px 20px;
+    cursor: pointer;
+    border: none;
+    position: absolute;
+    z-index: 999;
+    border-radius: 20px;
+    text-shadow: 4px 4px 2px rgba(255, 255, 255, 0.81);
+}
+
+a{
+    text-decoration: none;
+}
+/* ----------------------------mini quiz logog------------------------------ */
+.logo-mini{
+    width: 15%;
+  position: absolute;
+  left: 5%;
+  top: 5%;
+   
+}
+
+/* ----------------------------Level Button Style------------------------------ */
+#gotoLevel2, #gotoLevel3{
+    display: none;
+    margin: 100px 200px;
+}
+
+#level2{
+    display: none;
+}
+
+#gotoLevel3{
+    display: none;
+}
+
+#level3{
+    display: none;
+}
+
+#restartLevel1{
+    display: block;
+    margin-left: 30%;
+}
+
+#trueButton , #falseButton {
+    margin: 50px;
+    background-color: #ffcd2e;
+    border: none;
+    font-size: 20px;
+    color:#063738;
+    padding: 20px;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    text-align: center;
+    text-decoration: none;
+    text-shadow: 4px 4px 2px rgba(255, 255, 255, 0.81);
+    overflow: hidden;
+    cursor: pointer;
+    font-family: '30 Pack Girl', sans-serif;
+}
+
+#trueButton:hover , #falseButton:hover{
+    background-color: orangered;
+    border: none;
+}
+
+/* ---------------------------- QUiz Game Level Background------------------------------ */
+
+#level1, #level2{
+    height: 100vh;
+    width: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#level1{
+    background-image: url('./images/land.png');
+}
+
+#level2{
+    background-image: url('./images/mountain_area.png');
+}
+
+/* ----------------------------Quiz Box Styling------------------------------ */
+
+#questionbox{
+    /* border: 1px solid black; */
+    width: 50%;
+    height: 450px;
+    position: relative;
+    /* background-color: #f0faf2; */
+    --s: 50px; /* size of the corners */
+    border: 8px solid  #ffcd2e; 
+    padding: 10px;
+    /* height: 250px;
+    width: 300px; */
+    /* background: #f2f2f2 content-box; */
+    -webkit-backdrop-filter: blur(5px);
+    backdrop-filter: blur(5px);
+    mask: 
+      conic-gradient(#000 0 0) content-box,
+      conic-gradient(at var(--s) var(--s),#0000 75%,#000 0) 
+      0 0/calc(100% - var(--s)) calc(100% - var(--s));
+}
+
+#questiontext{
+    font-size: 25px;
+    margin: 40px;
+}
+
+#truefalseButtons{
+    position: absolute;
+    bottom: 70px;
+    left: 130px;
+}
+
+#result{
+    display: inline;
+    margin-left: 45%;
+    width: 100%;
+}
+
+#result img{
+    margin-top: 10px;
+}
+
+#points , #timer, #lives{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+    color: black;
+    width: 150px;
+    display: inline;
+    margin-left: 50px;
+    position: absolute;
+    
+}
+
+#points{
+    left:0;
+    bottom: 30px;
+}
+
+#timer{
+    right: 0;
+    bottom: 30px;
+}
+
+#lives{
+    left: 250px;
+    bottom: 30px;
+}
+
+#optionsButtons{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: -20px;
+    
+}
+
+.letter{
+    width: 30px;
+    height: 30px;
+    background-color: aqua;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#level1, #level2, #level3{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #b4dbc7;
+    
+}
+
+#level2{
+    background-image: url('./images/mountain_area.png');
+    background-size: cover;
+}
+
+#level3{
+    background-image: url('./images/waterfall.png');
+    background-size: cover;
+}
+
+.option-button{
+    width: 70%;
+    height: 30px;
+    display: block;
+    margin: auto;
+}
+
+/* ---------------------------------------------------------------------------------------- */
+
+input[type=button]{
+    background-color: aqua;
+    width: 40px;
+    height: 40px;
+    margin: 5px;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+}
+
+#letters{
+    display: grid;
+    grid-template-columns: repeat(8, 1fr) ;
+    width: 90%;
+    display: block;
+    margin: auto;
+    margin-top: 20px;
+}
+
+#word{
+    margin-left: 230px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+}
+
+#message{
+    margin-top: 30px;
+    margin-left: 230px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+}
+
+.container {
+    max-width: 960px;
+    margin: auto;
+  }
+  
+  
+  
+  h1, h3, p {
+    text-align: center;
+  }
+  
+  main {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 5px;
+  }
+  
+  .draggable-list {
+    padding: 5px;
+  }
+  
+  li {
+    list-style: none;
+    padding: 10px;
+    margin: 5px;
+    background-color: #cfd8dc;
+    border: 1px solid #b0bec5;
+    color: #263238;
+    cursor: grab;
+  }
+  
+  .over {
+    background-color: #90a4ae;
+  }
+  
+  
+  table {
+    max-width:640px;
+    margin: auto;
+    margin-bottom: 20px;
+    /* border: 1px solid #b0bec5; */
+  }
+  
+  th, td {
+    padding: 10px 10px;
+    font-size: 15px;
+  }
+  
+  td, th {
+    border: 1px solid black;
+  }
+  
+  tr{
+    background-color: #cfd8dc;
+  }
+  
+  #endMessage {
+    display: none;
+  }
+
+  .matchinginfo{
+    margin: 20px;
+  }
+
+  /* -------------------------styling of diamond hover---------------------------------- */
+#grid-funfacts{
+    width: 100%;
+    height: 100%;
+    height: auto;
+    display: grid;
+}
+.grid-area-one, .grid-area-two, .grid-area-nine, .grid-area-four, .grid-area-five, .grid-area-twelve, .grid-area-ten{
+    position: absolute;
+}
+.grid-area-two{
+    top: 100x;
+    right: 20px;
+}
+
+.grid-area-one{
+    top: 30px;
+  right: 200px;
+}
+.grid-area-nine{
+    left: 50%;
+    top: 400px;
+} 
+
+.grid-area-five{
+    
+    left: 40%;
+    top: 0px;
+}
+
+.grid-area-twelev{
+    right: 40%;
+    top: 0px;
+}
+
+.grid-area-ten{
+    left: 30%;
+    top: 30px;
+}
+  
+.facts{
+    font-size: 11px;
+    text-align: center;
+}
+  
+h3, p{
+    color:black;
+}
+  
+  
+  
+.stuff {
+    margin-top: 60px;
+    width: 400px;
+    opacity: 0.0;
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+    border-radius: 35%;
+    padding: 1%;
+    background-color: rgba(6,55,56,255,1.0);
+    -webkit-transition: all 500ms ease-in-out;
+    -moz-transition: all 500ms ease-in-out;
+    -ms-transition: all 500ms ease-in-out;
+    -o-transition: all 500ms ease-in-out;
+    transition: all 500ms ease-in-out;
+}
+.hover {
+    width:100px;
+    height:200px;
+    margin-bottom:5px;
+
+
+}
+.hover:hover + .stuff {
+    opacity: 1.0;
+}
+
+
+
+
+.d1{
+    left: 80px;
+    right: 100px;
+}
+
+  /* -------------------------------Hover Diamonds grid layout-------------------------------- */
+
+#winnerbutton{
+    display: block;
+    margin: auto;
+    background-color: #ffcd2e;
+    padding: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    display: none;
+}
+
+.modal{
+    background-color: rgba(0, 0, 0, 0.3);
+    opacity: 0;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    transition: all 0.3s ease-in-out;
+    z-index: -1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 450px;
+}
+
+.modal.open{
+    opacity: 1;
+    z-index: 999;
+}
+
+.modal-inner{
+    background-color: rgba(0, 0, 0, 0.3);
+    border-radius: 5px;
+    padding: 15px 25px;
+    text-align: center;
+    width: 100%;
+    height: 450px;
+}
+
+#totals{
+    width: 100%;
+    height: 30px;
+    position: relative;
+    margin-bottom: 20px;
+    margin-top: -20px;
+}
+
+#totalpoints, #totallives{
+    font-family: Arial, Helvetica, sans-serif;
+    display: inline;
+    color: #ffcd2e;
+    font-size: 20px;
+    position: absolute;
+}
+
+#totalpoints{
+    left: 70px;
+}
+
+#totallives{
+    right: 70px;
+}
+
+#brain{
+    width: 47%;
+}
+
+#modal h2{
+    color: aqua;
+}
+
+#replay{
+    background-color: orangered;
+    color: #ffcd2e;
+    padding: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+ 

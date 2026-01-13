@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="./images/island_logo-01.png">
+    <link rel="stylesheet" href="styleslevels.css">
+    <link href="https://fonts.cdnfonts.com/css/30-pack-girl" rel="stylesheet">
+    <title>L2 IslezAdventure Quiz</title>
+</head>
+<body id="level">
+
+    <div id="startcontainer2">
+        <img class="logo-mini" src="./images/island_logo-01.png">
+
+        <button id="startLevel2">Level 2</button>
+        
+
+        <section id="grid-funfacts">
+
+ <!--------------------FUN FACT 1---------------------------> 
+            
+            <div class="hover grid-area-two"></div>
+            <div class="stuff grid-area-two">
+                <h3>FUN <strong>FACT</strong></h3>
+                <br>
+                <p class="fact">
+                    The ocean is divided into into <b>4 zones.</b>
+                    
+                    <b>Epipelagic_Upper Zone</b><br>
+                    Where most of plant life and organism exists in the ocean
+                        most of sunlight  in this zone
+                    <br>
+                    <b>Bathypelagic Zone</b></br>
+                    From this zone down, there is no more plant life.
+                    <br>
+                    <b>Hadal Zone</b>
+                    This zone is completely dark, and cold with v-shaped trenches.
+                </p>
+                
+    </div>
+
+     <!--------------------FUN FACT 2--------------------------->
+
+
+                <div class="hover grid-area-four"></div>
+                <div class="stuff grid-area-four">
+     
+                 
+                 <h3>FUN <strong>FACT</strong></h3>
+                 <br>
+                 <p class="fact">Islands are areas of land that are not connected <br>
+                   to a continent and are surrounded by water. 
+                   <br>
+                   <br>
+                   Small islands are sometimes called cays, keys, or islets. 
+                   A group of islands is often called <b>an archipelago.</b>
+               </p>
+                 <br>
+                </div>
+
+     <!--------------------FUN FACT 3--------------------------->
+                
+                <div class="hover grid-area-five"></div>
+                <div class="stuff grid-area-five">
+          
+                      
+                      <h3>FUN <strong>FACT</strong></h3>
+                      <br>
+                      <p class="fact">The highest mountain on an island is <b>Puncak Jaya</b><br>
+                        on the island of New Guinea.
+                        </p>
+                      <br>
+                </div>
+
+        </section>    
+    </div>
+
+    <section id="level2">
+        <img class="logo-mini" src="./images/island_logo-01.png">
+
+
+        <div id="questionbox"> 
+
+            <p id="questiontext"></p>
+
+            <a href="level1.html"><button id="restartLevel1">Restart</button></a>
+
+            <a href="level3.html"><button id="gotoLevel3">Level 3</button></a>
+
+            <button id="gotoLevel2">Level 2</button>
+
+            <div id="optionsButtons">
+
+            </div>
+
+            <div id="result"></div>
+
+            <div id="points"></div>
+
+            <div id="lives"></div>
+
+            <div id="timer"></div>
+
+        </div>
+
+    </section>
+
+    <audio id="right">
+        <source src="./audio/right.mp3" type="audio/mpeg">
+    </audio>
+
+    <audio id="wrong">
+        <source src="./audio/wrong.mp3" type="audio/mpeg">
+    </audio>
+
+    <audio id="success">
+        <source src="./audio/success.mp3" type="audio/mpeg">
+    </audio>
+
+    <audio id="lose">
+        <source src="./audio/lose.mp3" type="audio/mpeg">
+    </audio>
+
+    <audio id="loselife">
+        <source src="./audio/loselife.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="scorelives.js"></script>
+    <script src="script2.js"></script>
+    
+</body>
+</html>
